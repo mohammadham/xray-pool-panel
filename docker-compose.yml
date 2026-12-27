@@ -1,0 +1,9 @@
+services:
+  xray-pool:
+    build: .
+    image: xray-pool:latest
+    container_name: xray-pool
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./data:/data
